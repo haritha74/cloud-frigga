@@ -44,8 +44,8 @@ Requirements: Node.js 20 or later and a MongoDB connection (Atlas or local Mongo
 1. Clone the repository and open its root directory.
 
    ```bash
-   git clone https://github.com/Girish-web-dev/frigga-cloud.git
-   cd frigga-cloud
+   git clone https://github.com/haritha74/cloud-frigga.git
+   cd cloud-frigga
    ```
 
 2. Install each application’s dependencies from the repository root:
@@ -140,6 +140,6 @@ For each activity, record the actual Code0 prompt and response summary, the file
 
 ## Repository and Submission Links
 
-- GitHub repository: https://github.com/Girish-web-dev/frigga-cloud
+- GitHub repository: https://github.com/haritha74/cloud-frigga
 - Frontend demo: add the current Render Static Site URL after confirming it.
 - Backend health check: https://campus-lost-found-2a4w.onrender.com/api/health
